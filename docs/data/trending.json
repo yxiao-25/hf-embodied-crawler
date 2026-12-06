@@ -1,236 +1,14 @@
 {
   "dates": [
-    "2026-11-28",
     "2026-11-29",
     "2026-11-30",
     "2026-12-01",
     "2026-12-02",
     "2026-12-04",
-    "2026-12-05"
+    "2026-12-05",
+    "2026-12-06"
   ],
   "data": {
-    "2026-11-28": [
-      {
-        "id": 201,
-        "crawl_date": "2026-11-28",
-        "rank": 1,
-        "model_id": "thinkingmachines/Inkling-2-Mini",
-        "author": "thinkingmachines",
-        "author_followers": 3887,
-        "downloads": 155741,
-        "likes": 6513,
-        "pipeline_tag": "image-text-to-text"
-      },
-      {
-        "id": 202,
-        "crawl_date": "2026-11-28",
-        "rank": 2,
-        "model_id": "unsloth/Inkling-2-Mini-GGUF",
-        "author": "unsloth",
-        "author_followers": 41310,
-        "downloads": 3302340,
-        "likes": 1626,
-        "pipeline_tag": "image-text-to-text"
-      },
-      {
-        "id": 203,
-        "crawl_date": "2026-11-28",
-        "rank": 3,
-        "model_id": "SulphurAI/Sulphur-3",
-        "author": "SulphurAI",
-        "author_followers": 1198,
-        "downloads": 539421,
-        "likes": 1391,
-        "pipeline_tag": null
-      },
-      {
-        "id": 204,
-        "crawl_date": "2026-11-28",
-        "rank": 4,
-        "model_id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-        "author": "prism-ml",
-        "author_followers": 4936,
-        "downloads": 382546,
-        "likes": 654,
-        "pipeline_tag": "text-generation"
-      },
-      {
-        "id": 205,
-        "crawl_date": "2026-11-28",
-        "rank": 5,
-        "model_id": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
-        "author": "AtomicChat",
-        "author_followers": 1845,
-        "downloads": 1059763,
-        "likes": 1049,
-        "pipeline_tag": "image-text-to-text"
-      },
-      {
-        "id": 206,
-        "crawl_date": "2026-11-28",
-        "rank": 6,
-        "model_id": "inworld/voice-isolator",
-        "author": "inworld",
-        "author_followers": 604,
-        "downloads": 20510,
-        "likes": 1018,
-        "pipeline_tag": "audio-to-audio"
-      },
-      {
-        "id": 207,
-        "crawl_date": "2026-11-28",
-        "rank": 7,
-        "model_id": "Lightricks/LTX-2.5",
-        "author": "Lightricks",
-        "author_followers": 7093,
-        "downloads": 3080701,
-        "likes": 13757,
-        "pipeline_tag": "image-to-video"
-      },
-      {
-        "id": 208,
-        "crawl_date": "2026-11-28",
-        "rank": 8,
-        "model_id": "llamaindex/OCRia-nano-1",
-        "author": "llamaindex",
-        "author_followers": 439,
-        "downloads": 626,
-        "likes": 368,
-        "pipeline_tag": "image-to-text"
-      },
-      {
-        "id": 209,
-        "crawl_date": "2026-11-28",
-        "rank": 9,
-        "model_id": "nvidia/Nemotron-Labs-Image-30B-A3B",
-        "author": "nvidia",
-        "author_followers": 77323,
-        "downloads": 1692,
-        "likes": 347,
-        "pipeline_tag": "text-to-image"
-      },
-      {
-        "id": 210,
-        "crawl_date": "2026-11-28",
-        "rank": 10,
-        "model_id": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
-        "author": "ISTA-DASLab",
-        "author_followers": 3304,
-        "downloads": 24931,
-        "likes": 297,
-        "pipeline_tag": "text-generation"
-      },
-      {
-        "id": 211,
-        "crawl_date": "2026-11-28",
-        "rank": 11,
-        "model_id": "strata-engine/Inkling-2-Mini-Strata",
-        "author": "strata-engine",
-        "author_followers": 292,
-        "downloads": 4532,
-        "likes": 311,
-        "pipeline_tag": "image-text-to-text"
-      },
-      {
-        "id": 212,
-        "crawl_date": "2026-11-28",
-        "rank": 12,
-        "model_id": "sand-ai/MAGI-2-preview",
-        "author": "sand-ai",
-        "author_followers": 491,
-        "downloads": 0,
-        "likes": 377,
-        "pipeline_tag": "image-text-to-video"
-      },
-      {
-        "id": 213,
-        "crawl_date": "2026-11-28",
-        "rank": 13,
-        "model_id": "apple/DepthPro2",
-        "author": "apple",
-        "author_followers": 8760,
-        "downloads": 0,
-        "likes": 1369,
-        "pipeline_tag": "depth-estimation"
-      },
-      {
-        "id": 214,
-        "crawl_date": "2026-11-28",
-        "rank": 14,
-        "model_id": "kandinskylab/Kandinsky-ImageSR-2.0",
-        "author": "kandinskylab",
-        "author_followers": 522,
-        "downloads": 582,
-        "likes": 208,
-        "pipeline_tag": "image-to-image"
-      },
-      {
-        "id": 215,
-        "crawl_date": "2026-11-28",
-        "rank": 15,
-        "model_id": "baidu/ERNIE-5.5-Flash-Preview",
-        "author": "baidu",
-        "author_followers": 4563,
-        "downloads": 2609,
-        "likes": 394,
-        "pipeline_tag": "text-generation"
-      },
-      {
-        "id": 216,
-        "crawl_date": "2026-11-28",
-        "rank": 16,
-        "model_id": "Qwen/Qwen3.8-27B",
-        "author": "Qwen",
-        "author_followers": 118552,
-        "downloads": 5752506,
-        "likes": 21947,
-        "pipeline_tag": "image-text-to-text"
-      },
-      {
-        "id": 217,
-        "crawl_date": "2026-11-28",
-        "rank": 17,
-        "model_id": "Lakonik/pi-H3",
-        "author": "Lakonik",
-        "author_followers": 101,
-        "downloads": 97525,
-        "likes": 371,
-        "pipeline_tag": "image-text-to-video"
-      },
-      {
-        "id": 218,
-        "crawl_date": "2026-11-28",
-        "rank": 18,
-        "model_id": "Sentinel7/h3",
-        "author": "Sentinel7",
-        "author_followers": 627,
-        "downloads": 0,
-        "likes": 2267,
-        "pipeline_tag": null
-      },
-      {
-        "id": 219,
-        "crawl_date": "2026-11-28",
-        "rank": 19,
-        "model_id": "inclusionAI/Ling-3.2-air",
-        "author": "inclusionAI",
-        "author_followers": 4238,
-        "downloads": 2403,
-        "likes": 309,
-        "pipeline_tag": null
-      },
-      {
-        "id": 220,
-        "crawl_date": "2026-11-28",
-        "rank": 20,
-        "model_id": "orcarouter/Inkling-2-Mini-abliterated-GGUF",
-        "author": "orcarouter",
-        "author_followers": 4375,
-        "downloads": 21019,
-        "likes": 345,
-        "pipeline_tag": "text-generation"
-      }
-    ],
     "2026-11-29": [
       {
         "id": 221,
@@ -1560,6 +1338,228 @@
         "author_followers": 109,
         "downloads": 2378,
         "likes": 375,
+        "pipeline_tag": "image-text-to-text"
+      }
+    ],
+    "2026-12-06": [
+      {
+        "id": 341,
+        "crawl_date": "2026-12-06",
+        "rank": 1,
+        "model_id": "Qwen/Qwen4-35B-A3B",
+        "author": "Qwen",
+        "author_followers": 122591,
+        "downloads": 63617,
+        "likes": 5399,
+        "pipeline_tag": "image-text-to-text"
+      },
+      {
+        "id": 342,
+        "crawl_date": "2026-12-06",
+        "rank": 2,
+        "model_id": "Amazon-FMR/Ergo",
+        "author": "Amazon-FMR",
+        "author_followers": 2598,
+        "downloads": 20274,
+        "likes": 2412,
+        "pipeline_tag": "text-generation"
+      },
+      {
+        "id": 343,
+        "crawl_date": "2026-12-06",
+        "rank": 3,
+        "model_id": "unsloth/Qwen4-35B-A3B-GGUF",
+        "author": "unsloth",
+        "author_followers": 42224,
+        "downloads": 7423061,
+        "likes": 1902,
+        "pipeline_tag": "image-text-to-text"
+      },
+      {
+        "id": 344,
+        "crawl_date": "2026-12-06",
+        "rank": 4,
+        "model_id": "baidu/Unlimited-SVG",
+        "author": "baidu",
+        "author_followers": 5557,
+        "downloads": 24016,
+        "likes": 2372,
+        "pipeline_tag": "image-text-to-text"
+      },
+      {
+        "id": 345,
+        "crawl_date": "2026-12-06",
+        "rank": 5,
+        "model_id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+        "author": "prism-ml",
+        "author_followers": 5215,
+        "downloads": 1100607,
+        "likes": 1309,
+        "pipeline_tag": "text-generation"
+      },
+      {
+        "id": 346,
+        "crawl_date": "2026-12-06",
+        "rank": 6,
+        "model_id": "ibm-granite/granite-docling-v2-2b",
+        "author": "ibm-granite",
+        "author_followers": 6596,
+        "downloads": 10472,
+        "likes": 574,
+        "pipeline_tag": "image-text-to-text"
+      },
+      {
+        "id": 347,
+        "crawl_date": "2026-12-06",
+        "rank": 7,
+        "model_id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+        "author": "AtomicChat",
+        "author_followers": 2282,
+        "downloads": 472538,
+        "likes": 799,
+        "pipeline_tag": "image-text-to-text"
+      },
+      {
+        "id": 348,
+        "crawl_date": "2026-12-06",
+        "rank": 8,
+        "model_id": "google/cellgemma-e4b",
+        "author": "google",
+        "author_followers": 76206,
+        "downloads": 12619,
+        "likes": 601,
+        "pipeline_tag": "text-generation"
+      },
+      {
+        "id": 349,
+        "crawl_date": "2026-12-06",
+        "rank": 9,
+        "model_id": "kandinskylab/Kandinsky-ImageSR-2.0",
+        "author": "kandinskylab",
+        "author_followers": 937,
+        "downloads": 9381,
+        "likes": 801,
+        "pipeline_tag": "image-to-image"
+      },
+      {
+        "id": 350,
+        "crawl_date": "2026-12-06",
+        "rank": 10,
+        "model_id": "thinkingmachines/Inkling-2-Mini",
+        "author": "thinkingmachines",
+        "author_followers": 4445,
+        "downloads": 335645,
+        "likes": 4523,
+        "pipeline_tag": "image-text-to-text"
+      },
+      {
+        "id": 351,
+        "crawl_date": "2026-12-06",
+        "rank": 11,
+        "model_id": "google/medgemma-2-26B-A4B-it",
+        "author": "google",
+        "author_followers": 76206,
+        "downloads": 3509,
+        "likes": 387,
+        "pipeline_tag": "image-text-to-text"
+      },
+      {
+        "id": 352,
+        "crawl_date": "2026-12-06",
+        "rank": 12,
+        "model_id": "orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+        "author": "orcarouter",
+        "author_followers": 4713,
+        "downloads": 188804,
+        "likes": 462,
+        "pipeline_tag": "text-generation"
+      },
+      {
+        "id": 353,
+        "crawl_date": "2026-12-06",
+        "rank": 13,
+        "model_id": "openbmb/MiniCPM5-15B-A2.5B",
+        "author": "openbmb",
+        "author_followers": 6574,
+        "downloads": 6248,
+        "likes": 831,
+        "pipeline_tag": "text-generation"
+      },
+      {
+        "id": 354,
+        "crawl_date": "2026-12-06",
+        "rank": 14,
+        "model_id": "Lightricks/LTX-2.5",
+        "author": "Lightricks",
+        "author_followers": 7274,
+        "downloads": 3112413,
+        "likes": 14384,
+        "pipeline_tag": "image-to-video"
+      },
+      {
+        "id": 355,
+        "crawl_date": "2026-12-06",
+        "rank": 15,
+        "model_id": "Qwen/Qwen4-35B-A3B-FP8",
+        "author": "Qwen",
+        "author_followers": 122591,
+        "downloads": 36015,
+        "likes": 523,
+        "pipeline_tag": "image-text-to-text"
+      },
+      {
+        "id": 356,
+        "crawl_date": "2026-12-06",
+        "rank": 16,
+        "model_id": "sliderforthewin/Looped-Qwen4-35B-A3B",
+        "author": "sliderforthewin",
+        "author_followers": 101,
+        "downloads": 0,
+        "likes": 201,
+        "pipeline_tag": null
+      },
+      {
+        "id": 357,
+        "crawl_date": "2026-12-06",
+        "rank": 17,
+        "model_id": "google/medgemma-2-E4B-it",
+        "author": "google",
+        "author_followers": 76206,
+        "downloads": 3193,
+        "likes": 273,
+        "pipeline_tag": "any-to-any"
+      },
+      {
+        "id": 358,
+        "crawl_date": "2026-12-06",
+        "rank": 18,
+        "model_id": "strata-engine/Qwen4-35B-A3B-Strata",
+        "author": "strata-engine",
+        "author_followers": 538,
+        "downloads": 273879,
+        "likes": 233,
+        "pipeline_tag": "text-generation"
+      },
+      {
+        "id": 359,
+        "crawl_date": "2026-12-06",
+        "rank": 19,
+        "model_id": "black-forest-labs/flung-8b",
+        "author": "black-forest-labs",
+        "author_followers": 44960,
+        "downloads": 621,
+        "likes": 229,
+        "pipeline_tag": "text-generation"
+      },
+      {
+        "id": 360,
+        "crawl_date": "2026-12-06",
+        "rank": 20,
+        "model_id": "OpenUncensored/Qwen4-35B-A3B-Uncensored",
+        "author": "OpenUncensored",
+        "author_followers": 392,
+        "downloads": 3018,
+        "likes": 325,
         "pipeline_tag": "image-text-to-text"
       }
     ]
